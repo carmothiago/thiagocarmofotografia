@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thiago Carmo Fotografia</title>
+<meta name="description" content="Fotografia de eventos, ensaios, família, moda e corporativo por Thiago Carmo.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--preto:#0c0b09;--papel:#f5f2ea;--ouro:#c2a14d;--texto:#24211b}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--papel);color:var(--texto);font:16px/1.7 Karla,system-ui,sans-serif}
+h1,h2,.marca{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ouro);outline-offset:3px}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding:18px 5vw;background:var(--preto);color:var(--papel)}
+.marca{font-size:1.25rem;text-decoration:none}
+nav{display:flex;gap:24px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--ouro)}
+.capa{min-height:78vh;display:flex;flex-direction:column;justify-content:flex-end;padding:8vh 5vw;color:var(--papel);
+ background:linear-gradient(transparent 30%,rgba(12,11,9,.85)),url("image/capa.jpg") center/cover,var(--preto)}
+.capa h1{font-size:clamp(2.4rem,7vw,5.5rem);max-width:14ch}
+.capa p{color:var(--ouro);font-size:1.15rem;margin-top:14px}
+section{padding:72px 5vw}
+.foto-perfil {
+  width: 800px;      /* diminua ou aumente conforme quiser */
+  max-width: 100%;   /* não estoura em telas pequenas */
+  height: auto;      /* mantém a proporção */
+}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:24px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filtros button{font:inherit;cursor:pointer;background:none;color:inherit;border:1px solid var(--ouro);padding:6px 18px}
+.filtros button[aria-pressed=true]{background:var(--preto);color:var(--papel);border-color:var(--preto)}
+.galeria{columns:3 260px;column-gap:12px}
+.galeria button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;margin-bottom:12px;break-inside:avoid}
+.galeria img{display:block;width:100%}
+.galeria [hidden]{display:none}
+.sobre{background:var(--preto);color:var(--papel);display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.sobre div{flex:1 1 320px;max-width:60ch}
+.sobre img{flex:0 1 340px;max-width:100%;border:1px solid var(--ouro);padding:10px}
+.contato{text-align:center}
+.contato a{display:inline-block;margin:8px;padding:12px 28px;background:var(--preto);color:var(--papel);text-decoration:none}
+.contato a:hover{background:var(--ouro);color:var(--preto)}
+footer{text-align:center;padding:24px;border-top:1px solid var(--ouro);font-size:.9rem}
+dialog{margin:auto;border:0;background:none;max-width:95vw;max-height:95vh}
+dialog::backdrop{background:rgba(12,11,9,.94)}
+dialog img{display:block;max-width:92vw;max-height:82vh;margin:auto}
+dialog form,dialog .nav{display:flex;justify-content:center;gap:12px;margin-top:12px}
+dialog button{font:inherit;background:var(--papel);border:0;padding:6px 18px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <a class="marca" href="#">Thiago Carmo Fotografia</a>
+  <nav><a href="#portfolio">Portfólio</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+</header>
+<main>
+  <div class="capa">
+    <h1>Registrando o que realmente importa</h1>
+    <p>Mais que fotos, histórias em imagens.</p>
+  </div>
+
+  <section id="portfolio">
+    <h2>Portfólio</h2>
+    <div class="filtros" id="filtros"></div>
+    <div class="galeria" id="galeria"></div>
+    <p id="vazio">As fotos serão publicadas em breve.</p>
+  </section>
+
+  <section class="sobre" id="sobre">
+    <div>
+      <h2>Sobre mim</h2>
+      <p>Sou Thiago Carmo, fotógrafo movido pela sensibilidade de enxergar beleza nas histórias que acontecem diante das lentes.<br>
+
+<br>Meu trabalho é transformar momentos em memórias, registrando não apenas o que acontece, mas também aquilo que muitas vezes passa despercebido: um gesto espontâneo, um olhar sincero, a delicadeza da luz, os detalhes e as emoções que tornam cada história única.<br>
+
+<br>Fotografo eventos, ensaios, famílias, moda e o cotidiano de empresas, explorando a conexão entre pessoas, ambientes e momentos. Busco uma fotografia que vá além da imagem, que tenha identidade, significado e sensibilidade.<br>
+
+<br>Acredito que cada história merece ser contada com autenticidade. Afinal, o tempo transforma momentos em lembranças, e a fotografia nos permite reencontrá-los.</p>
+    </div>
+    <!--<img src="image/thiago.jpg" alt="Retrato de Thiago Carmo" onerror="this.remove()">-->
+    <img class="foto-perfil" src="image/thiago.jpg" alt="Retrato de Thiago Carmo" onerror="this.remove()">
+  </section>
+
+  <section class="contato" id="contato">
+    <h2>Vamos fotografar?</h2>
+    <p>Conte o que você quer registrar, a data e o local.</p>
+    <a id="whats" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    <a id="insta" target="_blank" rel="noopener">Ver Instagram</a>
+    <a id="email">Enviar e-mail</a>
+  </section>
+</main>
+<footer>© <span id="ano"></span> Thiago Carmo Fotografia</footer>
+
+<dialog id="zoom" aria-label="Foto ampliada">
+  <img id="grande" alt="">
+  <div class="nav"><button id="ant">Anterior</button><button id="prox">Próxima</button></div>
+  <form method="dialog"><button>Fechar</button></form>
+</dialog>
+
+<script>
+// ===== EDITE AQUI =====
+const CONTATO = {
+  whatsapp: "5512981026740",   // 55 + DDD + número
+  instagram: "carmo.thiago",
+  email: "thiago.carmo261@gmail.com"
+};
+const MAX_FOTOS = 12; // por categoria
+// ======================
+
+const CATEGORIAS = { eventos:"Eventos", ensaios:"Ensaios", familia:"Família", moda:"Moda", corporativo:"Corporativo", urbana:"Urbana" };
+const $ = id => document.getElementById(id);
+
+$("whats").href = "https://wa.me/" + CONTATO.whatsapp;
+$("insta").href = "https://instagram.com/" + CONTATO.instagram;
+$("email").href = "mailto:" + CONTATO.email;
+$("ano").textContent = new Date().getFullYear();
+
+let filtro = "todas", atual = 0;
+
+for (const [chave, nome] of Object.entries({ todas:"Todas", ...CATEGORIAS })) {
+  const b = document.createElement("button");
+  b.textContent = nome;
+  b.setAttribute("aria-pressed", chave === filtro);
+  b.onclick = () => {
+    filtro = chave;
+    [...$("filtros").children].forEach(x => x.setAttribute("aria-pressed", x === b));
+    [...$("galeria").children].forEach(f => f.hidden = filtro !== "todas" && f.dataset.cat !== filtro);
+    avisar();
+  };
+  $("filtros").append(b);
+}
+
+const visiveis = () => [...$("galeria").querySelectorAll("button:not([hidden]) img")];
+const avisar = () => $("vazio").hidden = visiveis().length > 0;
+
+function mostrar(i) {
+  const lista = visiveis();
+  atual = (i + lista.length) % lista.length;
+  $("grande").src = lista[atual].src;
+  $("grande").alt = lista[atual].alt;
+}
+
+// Procura image/eventos-1.jpg, image/eventos-2.jpg, ...
+for (let n = 1; n <= MAX_FOTOS; n++) {
+  for (const [cat, nome] of Object.entries(CATEGORIAS)) {
+    const moldura = document.createElement("button");
+    const img = new Image();
+    moldura.dataset.cat = cat;
+    moldura.hidden = true;
+    moldura.append(img);
+    $("galeria").append(moldura);
+    img.alt = `${nome}, foto ${n}`;
+    img.onload = () => { moldura.hidden = filtro !== "todas" && filtro !== cat; avisar(); };
+    img.onerror = () => moldura.remove();
+    img.src = `image/${cat}-${n}.jpg`;
+    moldura.onclick = () => { mostrar(visiveis().indexOf(img)); $("zoom").showModal(); };
+  }
+}
+
+$("ant").onclick = () => mostrar(atual - 1);
+$("prox").onclick = () => mostrar(atual + 1);
+$("zoom").onkeydown = e => {
+  if (e.key === "ArrowLeft") mostrar(atual - 1);
+  if (e.key === "ArrowRight") mostrar(atual + 1);
+};
+</script>
+</body>
+</html>
